@@ -128,3 +128,7 @@ Add a `/metrics` endpoint to `api.py` exposing scraper success rate per brand,
 last-scrape timestamp per brand, and product counts. Scrape it with Prometheus,
 alert when a brand's success rate drops below 50% over 24h — that's how you
 catch silent breakage from HTML/JSON changes.
+
+
+Frontend only (Demo)
+https://staging.d2nc5m3fn3diw3.amplifyapp.com

@@ -4,7 +4,7 @@ import { doc, getDoc, setDoc, updateDoc, arrayUnion } from "firebase/firestore";
 import { auth, db } from "./firebase";
 
 // ----------- CONSTANTS -----------
-const API_BASE = "http://localhost:8000";
+const API_BASE = import.meta.env.VITE_API_BASE || "http://localhost:8000";
 
 // All 10 supported countries — hardcoded so the dropdown always works
 // even if the backend is slow to respond.

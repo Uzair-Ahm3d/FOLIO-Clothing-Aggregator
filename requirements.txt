@@ -1,0 +1,10 @@
+# Backend (FastAPI) runtime dependencies for cloud deploy.
+# Kafka/Spark are intentionally omitted — backend/api.py falls back to
+# direct SQLite writes when Kafka is unavailable.
+fastapi
+uvicorn[standard]
+pydantic
+requests
+scikit-learn
+pandas
+ddgs

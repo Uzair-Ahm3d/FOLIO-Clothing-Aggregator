@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+frontend
+src
+public
+*.log
+**/__pycache__
+.git
+.vscode
+stream_out.txt
